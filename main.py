@@ -44,6 +44,8 @@ def validate_entry(entry: str) -> None:
         raise ValueError("entry must keep both timestamps")
     if "my AI coworker" not in entry or "boss's AI" not in entry:
         raise ValueError("entry must keep both AIs in the scene")
+    if "their minutes had assigned every task" not in entry:
+        raise ValueError("entry must keep the minutes assigning the work")
     if not entry.endswith("the only human copied in."):
         raise ValueError("entry must close on the human copied in")
 
